@@ -1,0 +1,29 @@
+Steps:
+
+1. database connection
+2. Prepare the SQL statement
+3. Bind parameters to placeholders
+4. Execute the statement
+5. Fetch results (if applicable)
+6. Close the statement and connection
+
+
+Function used without prepared statement:
+
+- mysqli_connect($host, $user, $pass, $db) → Establish a database connection.
+- mysqli_query($conn, $sql) → Execute an SQL query (INSERT, UPDATE, DELETE, SELECT).
+- mysqli_fetch_assoc($result) → Fetch a row from a SELECT query result.
+- mysqli_error($conn) → Get the last error message.
+- mysqli_close($conn) → Close the database connection.
+
+Function used in prepared statement:
+
+- mysqli_connect($host, $user, $pass, $db) → Establish a database connection.
+- mysqli_prepare($conn, $sql) → Prepare an SQL query.
+- mysqli_stmt_bind_param($stmt, "types", $var1, $var2) → Bind parameters to the query.
+- mysqli_stmt_execute($stmt) → Execute the prepared query.
+- mysqli_stmt_get_result($stmt) → Fetch result for SELECT queries.
+- mysqli_fetch_assoc($result) → Fetch a row from the query result.
+- mysqli_stmt_error($stmt) → Get the last error message for the prepared statement.
+- mysqli_stmt_close($stmt) → Close the prepared statement.
+- mysqli_close($conn) → Close the database connection.
